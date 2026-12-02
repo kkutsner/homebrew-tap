@@ -8,15 +8,15 @@ class Kvim < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/kkutsner/kvim/releases/download/v0.16.0/kvim-0.16.0-aarch64-apple-darwin.tar.gz",
+      url "https://github.com/kkutsner/kvim/releases/download/v0.18.0/kvim-0.18.0-aarch64-apple-darwin.tar.gz",
           using: GitHubPrivateReleaseDownloadStrategy
-      sha256 "9d962a6fbc142fa35a23bdbc0f4ec65a2f93953d201b1cea4c257f42f1598bfd"
+      sha256 "23263b99d8cc3437fdda75c63042859d571138109d4c82839380c1e34d95e251"
     end
 
     on_intel do
-      url "https://github.com/kkutsner/kvim/releases/download/v0.16.0/kvim-0.16.0-x86_64-apple-darwin.tar.gz",
+      url "https://github.com/kkutsner/kvim/releases/download/v0.18.0/kvim-0.18.0-x86_64-apple-darwin.tar.gz",
           using: GitHubPrivateReleaseDownloadStrategy
-      sha256 "59193ffecb89bbcbf74b5eadff417e9f116e5854e8eb4ca3fc37bb71bef25ce1"
+      sha256 "73403199a017f4c6f62376f284fa3e42bc081bd816dff2e7e01af80727acc3d9"
     end
   end
 
