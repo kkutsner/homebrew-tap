@@ -1,8 +1,8 @@
 require_relative "../lib/private_github_release_download_strategy"
 
 cask "kterm" do
-  version "0.17.0"
-  sha256 "d3e1b0fede0ffe60b1b211929b90e46686d5b504dedf68cdbdc5f9749fdcd369"
+  version "0.17.1"
+  sha256 "5c0eadf16b06b28549d79c283428d0c14cf0c0a852ec2ed7cfdfbd2cf3bd61da"
 
   url "https://github.com/kkutsner/kterm/releases/download/v#{version}/Kterm-#{version}-arm64.zip",
       using: GitHubPrivateReleaseDownloadStrategy
