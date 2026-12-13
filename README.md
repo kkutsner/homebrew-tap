@@ -33,3 +33,19 @@ brew install kkutsner/tap/kvim
 
 The formula reads the token managed by GitHub CLI. For non-interactive use,
 provide an authorized token through `HOMEBREW_GITHUB_API_TOKEN`.
+
+## kgit
+
+kgit is built from source on macOS, because its releases do not include macOS
+binaries yet. The repository is private, so your GitHub account must have access
+to [`kkutsner/kgit`](https://github.com/kkutsner/kgit), and `git` must be able to
+clone it over HTTPS.
+
+Let GitHub CLI handle git credentials, then install kgit:
+
+```sh
+brew install gh
+gh auth login
+gh auth setup-git
+brew install kkutsner/tap/kgit
+```
